@@ -1,0 +1,21 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/page_inicio"
+        android:title="Inicio"
+        android:icon="@drawable/icon_home" />
+
+    <item
+        android:id="@+id/page_fav"
+        android:title="Favoritos"
+        android:icon="@drawable/icon_favorite" />
+
+    <item
+        android:id="@+id/page_sett"
+        android:title="Configuracion"
+        android:icon="@drawable/icon_settings" />
+    <item
+        android:id="@+id/page_profile"
+        android:title="Perfil"
+        android:icon="@drawable/inicio_img" />
+</menu>
